@@ -1,0 +1,104 @@
+THIRD-PARTY NOTICES - Photo Stats
+=================================
+
+Photo Stats itself is licensed under the MIT License (see LICENSE).
+It uses, and the distributed PhotoStats.exe bundles, the third-party
+software listed below. Each component remains under its own licence.
+Full licence texts are available at the links given.
+
+
+1. ExifTool
+   Copyright (c) Phil Harvey
+   Licence: Perl "Artistic License" or GNU General Public License (your choice)
+   https://exiftool.org
+   https://exiftool.org/index.html#license
+   Used to read photo metadata. Photo Stats runs ExifTool as a separate
+   program, in read-only mode only (it never writes to your files).
+   The Windows executable distribution of ExifTool includes a copy of Perl.
+   Source code of ExifTool is available from the website above.
+
+
+2. Chart.js
+   Copyright (c) 2014-2024 Chart.js Contributors
+   Licence: MIT
+   https://www.chartjs.org
+   https://github.com/chartjs/Chart.js/blob/master/LICENSE.md
+
+   Permission is hereby granted, free of charge, to any person obtaining a
+   copy of this software and associated documentation files (the "Software"),
+   to deal in the Software without restriction, including without limitation
+   the rights to use, copy, modify, merge, publish, distribute, sublicense,
+   and/or sell copies of the Software, and to permit persons to whom the
+   Software is furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+
+3. pywebview
+   Copyright (c) Roman Sirokov and contributors
+   Licence: BSD 3-Clause
+   https://pywebview.flowrl.com
+   https://github.com/r0x0r/pywebview/blob/master/LICENSE
+   Provides the native application window.
+   Its dependencies (for example pythonnet, bottle, proxy_tools,
+   typing_extensions) are distributed under MIT, BSD or PSF licences;
+   see their respective project pages.
+
+
+4. ExifRead
+   Copyright (c) the ExifRead authors
+   Licence: BSD 3-Clause
+   https://github.com/ianare/exif-py
+   Used as a limited fallback metadata reader when ExifTool is unavailable.
+
+
+5. Python
+   Copyright (c) Python Software Foundation
+   Licence: Python Software Foundation License
+   https://docs.python.org/3/license.html
+   The Python runtime is included in PhotoStats.exe.
+
+
+6. PyInstaller
+   Copyright (c) PyInstaller Development Team
+   Licence: GNU GPL v2 or later, with a special exception that allows the
+   executables it produces to be distributed under any licence.
+   https://pyinstaller.org
+   https://github.com/pyinstaller/pyinstaller/blob/develop/COPYING.txt
+   Used only to build PhotoStats.exe.
+
+
+BSD 3-Clause licence (applies to pywebview and ExifRead; the copyright
+holders are those named above)
+--------------------------------------------------------------------
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
